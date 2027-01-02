@@ -1,3 +1,8 @@
+**Author: Abdelrhman Alaa**
+
+**Group: 2**
+
+**Date: 02/01/2027**
 ## Part B
 ## 1. Today’s site what it has, and 3 problems from your audit
 The current website is a simple static webpage built with HTML and CSS. It contains a heading, some text, and a button. It has a basic structure and limited functionality so, it needs the catalogue and the "Notify me" form created alongside with backend and database.
