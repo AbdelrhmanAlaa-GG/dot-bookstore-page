@@ -6,11 +6,13 @@ The current website is a simple static webpage built with HTML and CSS. It conta
 
 | Category | Score | Top finding | Fix |
 |---|---:|---|---|
-| Performance | 100 | None | None |
-| Accessibility | 100 | None | None |
+| Performance | 100 | Fast loading | None |
+| Accessibility | 100 | Nothing wrong with our colors | None |
 | Best Practices | 96 | None | None |
 | SEO | 90 | No meta data so it can't be found easily using search engine | Adding Meta data |
 
+
+[View my Lighthouse audit report](abdelrhmanalaa-gg.github.io-20270102T031521.html)
 ![Lighthouse scores](images/lighthouse-before.png)
 
 ## 3. Goals 3 measurable goals, e.g. “Performance 90+ on Mobile”
